@@ -12,6 +12,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 option(PREFBAR_BUILD_PS5 "Build PrefBar for the PS5 using the Payload SDK" OFF)
 option(PREFBAR_DEBUG_NOTIFY "Compile optional system-toast notifications" ON)
 option(PREFBAR_ENABLE_WEB "Compile the embedded Control Center HTTP server" ON)
+option(PREFBAR_ENABLE_LAUNCHER "Register the PrefBar shortcut in the PS5 Media tab" ON)
 
 if(PREFBAR_BUILD_PS5)
     set(PREFBAR_SDK "$ENV{PS5_PAYLOAD_SDK}")
@@ -179,6 +180,9 @@ if(PREFBAR_BUILD_PS5)
             PREFBAR_LAUNCHER_TITLE_ID=\"${PREFBAR_LAUNCHER_TITLE_ID}\"
             PREFBAR_LAUNCHER_PORT=${PREFBAR_LAUNCHER_PORT}
         )
+        if(NOT PREFBAR_ENABLE_LAUNCHER)
+            target_compile_definitions(prefbar_controller PRIVATE PREFBAR_NO_LAUNCHER=1)
+        endif()
     endif()
     set_target_properties(prefbar_controller PROPERTIES
         OUTPUT_NAME "PrefBar_controller_v0.4.1.elf"

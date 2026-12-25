@@ -476,6 +476,9 @@ void* launcher_worker(void*) noexcept {
 } // namespace
 
 void request_install() noexcept {
+#ifdef PREFBAR_NO_LAUNCHER
+    return; /* Built without the Media shortcut: leave the app database alone. */
+#endif
     if (!prefbar::web::is_running() ||
         g_installed.load(std::memory_order_acquire)) {
         return;
