@@ -1,6 +1,6 @@
 > [!NOTE]
 > This is a fork of [X1NONs/PrefBar](https://github.com/X1NONs/PrefBar) with support for firmware 14.42.
-> Tested for a short time on a PS5 Pro (14.42) with GTA VI. A long-term test is still pending.
+> Tested for about 2.5 hours on a PS5 Pro (14.42) with four games, without a crash. Rest mode is not tested.
 > Download: [Releases](https://github.com/Pyro1992/PrefBar/releases)
 
 <p align="center">
@@ -96,7 +96,7 @@ PrefBar is designed to be a universal payload for jailbroken PS5 consoles. Howev
 | **11.XX**      | ✅ Supported
 | **12.XX**      | ✅ Supported
 | **13.XX**      | ✅ Supported
-| **14.42**      | 🟡 Overlay works in a short test (PS5 Pro), long-term test pending
+| **14.42**      | 🟢 Overlay works, about 2.5 hours without a crash (PS5 Pro). Rest mode not tested
 | **Other 14.XX** | 🟡 Unverified or might not work
 
 please [open an issue](https://github.com/X1NONs/PrefBar/issues) with your result so this table can be updated.
