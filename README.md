@@ -1,3 +1,8 @@
+> [!NOTE]
+> This is a fork of [X1NONs/PrefBar](https://github.com/X1NONs/PrefBar) with support for firmware 14.42.
+> Tested briefly on a PS5 Pro (14.42) with GTA VI. A long-term test is still pending.
+> Download: [Releases](https://github.com/Pyro1992/PrefBar/releases)
+
 <p align="center">
   <img src="Docs/logo.png" alt="PrefBar Logo" width="90%" height="120">
 </p>
@@ -204,3 +209,5 @@ Tips go directly toward API credits used for PrefBar development, debugging, and
 For full credits, attribution, and source provenance, see [CREDITS.md](Docs/CREDITS.md).
 
 **Disclaimer:** PrefBar is unofficial homebrew. Use it at your own risk.
+
+Created with help from AI (Claude) to speed up development.
